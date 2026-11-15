@@ -7,7 +7,7 @@ A lightweight, responsive static site. No JavaScript, package installation, or b
 - `index.html`: homepage, About Me, selected papers and education/experience.
 - `publications.html`: all ten publications from the previous homepage.
 - `assets/site.css`: shared styles and responsive layouts.
-- `assets/images/research/`: original paper figures, optimized as WebP.
+- `assets/images/research/`: paper figures in WebP and author-provided landscape JPEG teasers.
 - `assets/images/logos/`: emblems extracted from the original logo strips.
 - `docs/original-homepage.md`: unchanged copy of the previous homepage (excluded from Jekyll output).
 - Existing portrait, PDFs and source logo strips remain in place.
@@ -25,8 +25,8 @@ Use relative local asset paths so the site works at either a domain root or a pr
 ## Figure sources
 
 - SCINeRF, Figure 1: https://openaccess.thecvf.com/content/CVPR2024/papers/Li_SCINeRF_Neural_Radiance_Fields_from_a_Snapshot_Compressive_Image_CVPR_2024_paper.pdf
-- DerainNeRF, Figure 1: https://arxiv.org/abs/2403.20013
-- TI-3DGS, Figure 1: https://rasevents.org/uploads/documents/pdfviewer/f3/12/223790-0927.pdf
+- DerainNeRF: author-provided landscape `derainnerf_teaser.jpg`, copied to `assets/images/research/derainnerf-teaser.jpg`.
+- TI-3DGS: author-provided landscape `ti3dgs_teaser.jpg`, copied to `assets/images/research/ti3dgs-teaser.jpg`.
 - SCIGaussian-D: author-provided `teaser_1(2).jpg`.
 
-The figures are extracted from the original sources, not from the generated mockups. The portrait retains its original 200×301 resolution. Logo sources are `combinedLogos5.png` and `combinedLogos2.png`.
+The figures use original sources or author-provided teasers, not generated mockups. The older DerainNeRF and TI-3DGS WebP files are retained but no longer referenced by the homepage. The portrait retains its original 200×301 resolution. Logo sources are `combinedLogos5.png` and `combinedLogos2.png`.
