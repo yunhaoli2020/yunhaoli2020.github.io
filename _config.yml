@@ -1,1 +1,6 @@
-theme: jekyll-theme-cayman
+title: Yunhao Li
+description: Computer vision, computational photography, and 3D reconstruction.
+# Plain HTML pages carry their own layout and work on GitHub Pages or any static host.
+exclude:
+  - docs
+  - README.md
