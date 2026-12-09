@@ -5,3 +5,18 @@
 @media(max-width:540px){.site-header{align-items:flex-start;flex-direction:column;gap:14px}.nav{width:100%;justify-content:space-between;gap:10px}.hero{grid-template-columns:minmax(0,1fr) 100px;gap:14px;align-items:start}.hero-copy{display:contents}.eyebrow{grid-column:1/-1;margin-bottom:0}.hero h1{font-size:44px;margin:0;grid-column:1;grid-row:2}.position{grid-column:1;grid-row:3;font-size:16px}.portrait{grid-column:2;grid-row:2/4;width:100px}.actions{grid-column:1/-1;margin-top:8px}.tags{grid-column:1/-1;margin:4px 0 0}.section{padding:28px 0}h2{font-size:30px}.section-header{align-items:flex-start;flex-direction:column;gap:8px}.paper{grid-template-columns:1fr;gap:16px;padding:24px 0}.paper-image{min-height:0}.paper-image img{max-height:190px}.paper h3{font-size:27px}.paper-title{font-size:16px}.authors{font-size:15px}.experience-grid{grid-template-columns:1fr;gap:26px;margin-top:26px}.experience-item{grid-template-columns:66px minmax(0,1fr);gap:18px}.school-logo{width:66px;height:70px}.experience-item h3{font-size:20px}.experience-item p{font-size:16px}.page-heading h1{font-size:38px}.publication-list h2{font-size:18px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{body{background:white;font-size:11pt}.container{width:100%}.nav,.actions,.skip-link{display:none}.hero{padding-top:20px}.paper,.experience-item{break-inside:avoid}.site-footer{font-size:10pt}a{color:inherit}}
+
+/* Separate award badge for highlighted publications. */
+.paper-badges{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.highlight-badge{display:inline-flex;align-items:center;gap:5px;padding:3px 10px;border:1px solid #EDBE91;border-radius:5px;background:#FFF0E0;color:#9A4600;font-size:14px;font-weight:700;line-height:1.5;white-space:nowrap;vertical-align:middle}
+.publication-venue .highlight-badge{margin-left:8px}
+.paper-meta{flex-wrap:wrap}
+
+/* About Me links: emphasize names without underlines. */
+.about a{font-weight:700;text-decoration:none}
+.about a:hover{color:#064da9;text-decoration:none}
+
+/* Make the research-area eyebrow readable while keeping the name dominant. */
+.eyebrow{font-size:15px;letter-spacing:.12em;color:#365f86}
+@media(max-width:760px){.eyebrow{font-size:13px;letter-spacing:.08em}}
+@media(max-width:540px){.eyebrow{font-size:12px;letter-spacing:.06em}}
